@@ -1,0 +1,11 @@
+import { Unidad } from 'src/core/domain/entities/unidad.entity';
+import { UnidadOrm } from '../entities/unidad.orm-entity';
+import { Injectable } from '@nestjs/common';
+import { BaseMapper } from './base.mapper';
+
+@Injectable()
+export class UnidadMapper extends BaseMapper<UnidadOrm, Unidad> {
+  constructor() {
+    super(Unidad, UnidadOrm);
+  }
+}

@@ -1,0 +1,5 @@
+export enum StatusGrupo{
+    CALIFICADO='CALIFICADO',
+    NO_CALIFICADO='NO_CALIFICADO',
+    ABANDONADO='ABANDONADO'
+}
